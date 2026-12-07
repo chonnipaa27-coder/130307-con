@@ -9,341 +9,298 @@
     <!-- FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
     
+    <!-- Tailwind Config -->
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
                         sans: ['"Noto Sans TC"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            light: '#f0fdfa', // teal-50
+                            DEFAULT: '#0d9488', // teal-600
+                            dark: '#0f766e', // teal-700
+                        }
                     }
                 }
             }
         }
     </script>
     <style>
-        /* พื้นหลังลายจุดสไตล์ Pop-Art */
-        body {
-            background-color: #FFFDF9;
-            background-image: radial-gradient(#E2D9C8 1.5px, transparent 1.5px);
-            background-size: 20px 20px;
-        }
-
-        /* กรอบขอบดำหนา + เงาทึบ (Neo-Brutalism) */
-        .neo-card {
-            border: 3px solid #1E293B;
-            box-shadow: 6px 6px 0px #1E293B;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-        .neo-card:hover {
-            transform: translate(-2px, -2px);
-            box-shadow: 8px 8px 0px #1E293B;
-        }
-
-        .neo-btn {
-            border: 2.5px solid #1E293B;
-            box-shadow: 4px 4px 0px #1E293B;
-            transition: all 0.15s ease;
-        }
-        .neo-btn:active {
-            transform: translate(2px, 2px);
-            box-shadow: 1px 1px 0px #1E293B;
-        }
-
-        .neo-tag {
-            border: 2px solid #1E293B;
-            box-shadow: 2px 2px 0px #1E293B;
+        .img-overlay {
+            background: linear-gradient(to top, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0) 100%);
         }
     </style>
 </head>
-<body class="text-slate-900 antialiased selection:bg-amber-300 selection:text-slate-900 pb-20">
+<body class="text-slate-800 antialiased bg-slate-50 selection:bg-teal-100 selection:text-teal-900 overflow-x-hidden">
 
-    <!-- ================= FLOATING TOP NAVBAR ================= -->
-    <header class="sticky top-4 z-40 px-4 max-w-3xl mx-auto">
-        <nav class="bg-white rounded-3xl px-4 py-3 neo-card flex items-center justify-between gap-2">
-            <!-- Brand / Name -->
-            <a href="#top" class="flex items-center gap-2.5 flex-shrink-0">
-                <div class="w-8 h-9 rounded-full bg-amber-400 border-2 border-slate-900 flex items-center justify-center shadow-[2px_2px_0px_#1E293B]">
-                    <i class="fa-solid fa-sparkles text-xs text-slate-900"></i>
-                </div>
-                <span class="font-black text-lg tracking-tight leading-tight">莫思清</span>
-            </a>
-
-            <!-- Navigation Links -->
-            <div class="flex items-center gap-3 sm:gap-5 text-xs sm:text-sm font-bold text-slate-700">
-                <a href="#about" class="hover:text-amber-600 transition-colors text-center leading-tight">關於我</a>
-                <a href="#skills" class="hover:text-amber-600 transition-colors text-center leading-tight">專長興趣</a>
-                <a href="#portfolio" class="hover:text-amber-600 transition-colors text-center leading-tight">作品展示</a>
-            </div>
-
-            <!-- CTA Button -->
-            <a href="#contact" class="bg-amber-400 hover:bg-amber-300 text-slate-900 font-black text-xs sm:text-sm px-3.5 py-2 rounded-xl neo-btn flex-shrink-0">
-                聯絡我
-            </a>
-        </nav>
-    </header>
-
-    <main id="top" class="max-w-3xl mx-auto px-4 pt-8 space-y-12">
-
-        <!-- ================= HERO / PROFILE SECTION ================= -->
-        <section id="about" class="bg-white rounded-[2rem] p-6 sm:p-10 neo-card relative overflow-hidden">
-            <div class="flex flex-col sm:flex-row items-center gap-8">
-                <!-- Profile Image -->
-                <div class="relative flex-shrink-0">
-                    <div class="w-44 h-56 sm:w-48 sm:h-60 rounded-3xl overflow-hidden border-[3px] border-slate-900 shadow-[5px_5px_0px_#1E293B] bg-teal-50">
-                        <img src="images/02.jpeg" alt="莫思清的照片" class="w-full h-full object-cover">
-                    </div>
-                    <span class="absolute -bottom-3 -right-3 bg-teal-400 text-slate-900 font-black text-xs px-3 py-1 rounded-full neo-tag">
-                        🇹🇭 泰國留學生
-                    </span>
-                </div>
-
-                <!-- Intro Text -->
-                <div class="text-center sm:text-left flex-1">
-                    <div class="inline-block bg-amber-300 text-slate-900 font-black text-xs px-3 py-1 rounded-full neo-tag mb-3">
-                        黎明技術學院 數位多媒體系
-                    </div>
-                    <h1 class="text-3xl sm:text-4xl font-black text-slate-900 mb-3">
-                        嗨！我是莫思清 👋
-                    </h1>
-                    <p class="text-lg font-bold text-teal-700 bg-teal-50 border-2 border-slate-900 rounded-2xl px-4 py-2.5 mb-4 inline-block">
-                        「我學習比較慢，但是我會努力學習。」
-                    </p>
-                    <p class="text-slate-700 font-medium leading-relaxed text-sm sm:text-base">
-                        目前就讀於數位多媒體系，雖然學習步調比較慢，但我對拍照與影片剪輯充滿熱情。來到台灣留學讓我接觸到許多新事物，我會保持努力與謙虛的心，一步一步累積實力，創作出有溫度的作品！
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ================= SKILLS & INTERESTS ================= -->
-        <section id="skills" class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            <!-- Skills Card -->
-            <div class="bg-white rounded-[2rem] p-6 neo-card">
-                <div class="flex items-center justify-between mb-5">
-                    <h2 class="text-xl font-black text-slate-900 flex items-center gap-2">
-                        <span class="w-8 h-8 rounded-xl bg-teal-400 border-2 border-slate-900 flex items-center justify-center text-sm">
-                            <i class="fa-solid fa-wand-magic-sparkles"></i>
-                        </span>
-                        創作專長
-                    </h2>
-                    <span class="bg-teal-100 text-slate-900 text-xs font-black px-2.5 py-1 rounded-lg neo-tag">SKILLS</span>
-                </div>
-                <div class="space-y-3">
-                    <div class="flex items-center gap-3 bg-slate-50 border-2 border-slate-900 p-3.5 rounded-2xl font-bold">
-                        <i class="fa-solid fa-camera-retro text-teal-600 text-lg w-6 text-center"></i>
-                        <span>拍照攝影 (Photography)</span>
-                    </div>
-                    <div class="flex items-center gap-3 bg-slate-50 border-2 border-slate-900 p-3.5 rounded-2xl font-bold">
-                        <i class="fa-solid fa-film text-teal-600 text-lg w-6 text-center"></i>
-                        <span>剪輯影片 (Video Editing)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Interests Card -->
-            <div class="bg-white rounded-[2rem] p-6 neo-card">
-                <div class="flex items-center justify-between mb-5">
-                    <h2 class="text-xl font-black text-slate-900 flex items-center gap-2">
-                        <span class="w-8 h-8 rounded-xl bg-pink-400 border-2 border-slate-900 flex items-center justify-center text-sm">
-                            <i class="fa-solid fa-heart"></i>
-                        </span>
-                        生活與靈感
-                    </h2>
-                    <span class="bg-pink-100 text-slate-900 text-xs font-black px-2.5 py-1 rounded-lg neo-tag">HOBBIES</span>
-                </div>
-                <div class="space-y-3">
-                    <div class="flex items-center gap-3 bg-slate-50 border-2 border-slate-900 p-3.5 rounded-2xl font-bold">
-                        <i class="fa-solid fa-book-open text-pink-500 text-lg w-6 text-center"></i>
-                        <span>讀書 (Reading)</span>
-                    </div>
-                    <div class="flex items-center gap-3 bg-slate-50 border-2 border-slate-900 p-3.5 rounded-2xl font-bold">
-                        <i class="fa-solid fa-moon text-indigo-500 text-lg w-6 text-center"></i>
-                        <span>睡覺 (Sleeping)</span>
-                    </div>
-                    <div class="flex items-center gap-3 bg-slate-50 border-2 border-slate-900 p-3.5 rounded-2xl font-bold">
-                        <i class="fa-solid fa-volleyball text-amber-500 text-lg w-6 text-center"></i>
-                        <span>打排球 (Volleyball)</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ================= PORTFOLIO GALLERY (POP-ART CARDS) ================= -->
-        <section id="portfolio" class="space-y-6">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 px-1">
-                <div>
-                    <h2 class="text-2xl sm:text-3xl font-black text-slate-900">作品集展示</h2>
-                    <p class="text-xs sm:text-sm font-bold text-slate-500 mt-1">
-                        <i class="fa-solid fa-magnifying-glass-plus mr-1"></i> 點擊圖片可放大觀看展示
-                    </p>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+    <div class="min-h-screen flex flex-col lg:flex-row w-full">
+        
+        <!-- ================= LEFT COLUMN: PROFILE HERO ================= -->
+        <div class="lg:w-2/5 xl:w-1/3 bg-white flex flex-col relative shadow-2xl z-10 lg:fixed lg:h-screen">
+            <!-- Decorative Top Gradient -->
+            <div class="h-32 bg-gradient-to-br from-teal-50 to-emerald-100 w-full absolute top-0 left-0"></div>
+            
+            <div class="flex-grow flex flex-col items-center justify-center p-10 mt-16 relative z-10">
                 
-                <!-- Card 1 -->
-                <article onclick="openModal(this)" class="bg-white rounded-[2rem] overflow-hidden neo-card cursor-pointer group flex flex-col">
-                    <div class="relative aspect-[4/3] overflow-hidden border-b-[3px] border-slate-900 bg-slate-100">
-                        <img src="images/GEM_PHOTO_9166A854-0B48-470C-8FAB-C2270B25475F_L0_001_recent_photo_B13D4E80-444C-477D-B1D0-1FA0F0E5A193.jpg" alt="生活光影隨拍" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <span class="absolute top-3 right-3 bg-pink-500 text-white text-xs font-black px-3 py-1 rounded-full neo-tag">
-                            攝影紀錄
-                        </span>
+                <!-- Interactive Profile Image Upload -->
+                <div class="relative group mb-8">
+                    <label for="profileUpload" class="cursor-pointer block relative rounded-[2.5rem] shadow-xl overflow-hidden w-64 h-80 transition-transform duration-500 hover:scale-[1.02]">
+                        <img id="profilePreview" src="images/02.jpeg" alt="莫思清的照片" class="w-full h-full object-cover">
+                        
+                        <!-- Hover Overlay -->
+                        <div class="absolute inset-0 img-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                            <div class="flex items-center justify-center text-white space-x-2">
+                                <i class="fa-solid fa-camera text-xl"></i>
+                                <span class="font-medium">更換照片</span>
+                            </div>
+                        </div>
+                    </label>
+                    <input type="file" id="profileUpload" class="hidden" accept="image/*" onchange="handleImageUpload(event)">
+                    
+                    <!-- Floating Edit Badge -->
+                    <div class="absolute -bottom-4 -right-4 bg-teal-500 text-white w-12 h-12 rounded-full border-4 border-white flex items-center justify-center shadow-lg pointer-events-none">
+                        <i class="fa-solid fa-pen text-sm"></i>
                     </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-black text-slate-900 mb-1">生活光影隨拍</h3>
-                        <p class="text-sm font-medium text-slate-500">捕捉森林步道、夕陽與公園的日常片刻</p>
-                    </div>
-                </article>
+                </div>
 
-                <!-- Card 2 -->
-                <article onclick="openModal(this)" class="bg-white rounded-[2rem] overflow-hidden neo-card cursor-pointer group flex flex-col">
-                    <div class="relative aspect-[4/3] overflow-hidden border-b-[3px] border-slate-900 bg-slate-100">
-                        <img src="images/GEM_PHOTO_4FB9A467-D327-4DAF-8F62-6B8CECC62F8C_L0_001_recent_photo_211EF333-A70A-4ECB-90E7-CC3ADBFC04E5.jpg" alt="士林官邸花卉記錄" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <span class="absolute top-3 right-3 bg-sky-400 text-slate-900 text-xs font-black px-3 py-1 rounded-full neo-tag">
-                            自然美學
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-black text-slate-900 mb-1">士林官邸花卉記錄</h3>
-                        <p class="text-sm font-medium text-slate-500">陽光灑落花瓣的自然色彩與光影練習</p>
-                    </div>
-                </article>
-
-                <!-- Card 3 -->
-                <article onclick="openModal(this)" class="bg-white rounded-[2rem] overflow-hidden neo-card cursor-pointer group flex flex-col">
-                    <div class="relative aspect-[4/3] overflow-hidden border-b-[3px] border-slate-900 bg-slate-100">
-                        <img src="images/GEM_PHOTO_27E964A6-87C5-4E67-B61D-7ED6D4B4EFF9_L0_001_recent_photo_6CEE28FC-C9B4-4048-88FD-0D591AD249C9.jpg" alt="海面波光" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <span class="absolute top-3 right-3 bg-amber-400 text-slate-900 text-xs font-black px-3 py-1 rounded-full neo-tag">
-                            風景攝影
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-black text-slate-900 mb-1">海面波光</h3>
-                        <p class="text-sm font-medium text-slate-500">在簡單的生活步調中感受海風與寧靜</p>
-                    </div>
-                </article>
-
-                <!-- Card 4 -->
-                <article onclick="openModal(this)" class="bg-white rounded-[2rem] overflow-hidden neo-card cursor-pointer group flex flex-col">
-                    <div class="relative aspect-[4/3] overflow-hidden border-b-[3px] border-slate-900 bg-slate-100">
-                        <img src="images/GEM_PHOTO_05C62E91-29B2-4422-9149-83EBE4875A3F_L0_001_recent_photo_2C3A0746-1F59-41D2-8A0C-400F0E2F12BA.jpg" alt="手繪人像創作" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <span class="absolute top-3 right-3 bg-purple-500 text-white text-xs font-black px-3 py-1 rounded-full neo-tag">
-                            繪畫技能
-                        </span>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-black text-slate-900 mb-1">手繪人像創作</h3>
-                        <p class="text-sm font-medium text-slate-500">細膩筆觸與傳統服飾銀飾的色彩演練</p>
-                    </div>
-                </article>
+                <!-- Basic Info -->
+                <h1 class="text-4xl font-bold text-slate-800 mb-3 text-center">莫思清</h1>
+                <p class="text-lg text-teal-600 font-medium text-center bg-teal-50 px-4 py-1.5 rounded-full mb-8">黎明技術學院 數位多媒體系</p>
 
             </div>
-        </section>
+        </div>
 
-        <!-- ================= CONTACT SECTION ================= -->
-        <section id="contact" class="bg-amber-300 rounded-[2rem] p-6 sm:p-10 neo-card">
-            <div class="mb-6">
-                <span class="bg-white text-slate-900 text-xs font-black px-3 py-1 rounded-full neo-tag">GET IN TOUCH</span>
-                <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">歡迎與我聯絡交流！</h2>
+        <!-- ================= RIGHT COLUMN: DETAILS ================= -->
+        <div class="hidden lg:block lg:w-2/5 xl:w-1/3 flex-shrink-0"></div>
+
+        <div class="lg:w-3/5 xl:w-2/3 flex flex-col justify-center p-8 md:p-16 lg:p-24 xl:px-32 bg-[#F8FAFC]">
+            
+            <!-- Introduction / Quote -->
+            <div class="mb-16">
+                <h2 class="text-sm font-bold tracking-widest text-slate-400 uppercase mb-4">About Me</h2>
+                <div class="relative mb-8">
+                    <i class="fa-solid fa-quote-left absolute -top-6 -left-8 text-6xl text-teal-500/10"></i>
+                    <h3 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-700 leading-tight">
+                        我學習比較慢，<br>
+                        <span class="text-teal-600">但是我會努力學習。</span>
+                    </h3>
+                </div>
+
+                <!-- Self-Introduction Card -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100">
+                    <p class="text-slate-600 text-lg leading-relaxed mb-6">
+                        大家好！我是來自泰國的莫思清，目前就讀於黎明技術學院數位多媒體系。雖然我的學習步調比較慢，但我對拍照與影片剪輯充滿熱情，也樂於嘗試各種數位創作。來到台灣留學讓我接觸到許多新事物，我會保持努力與謙虛的心，一步一步累積實力，創作出有溫度的作品！
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-4 py-1.5 bg-teal-50 text-teal-700 rounded-full text-sm font-medium"># 數位多媒體系</span>
+                        <span class="px-4 py-1.5 bg-slate-100 text-slate-600 rounded-full text-sm font-medium"># 泰國留學生</span>
+                        <span class="px-4 py-1.5 bg-slate-100 text-slate-600 rounded-full text-sm font-medium"># 攝影與剪輯</span>
+                    </div>
+                </div>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <!-- Email -->
-                <a href="mailto:bd1151007@venus.lit.edu.tw" class="bg-white p-4 rounded-2xl neo-btn flex items-center gap-3.5 hover:bg-blue-50">
-                    <div class="w-11 h-11 rounded-xl bg-blue-400 border-2 border-slate-900 flex items-center justify-center text-slate-900 flex-shrink-0">
-                        <i class="fa-regular fa-envelope text-xl"></i>
+            <div class="grid md:grid-cols-2 gap-12 mb-16">
+                <!-- Skills -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-teal-50 flex items-center justify-center mr-4 text-teal-600">
+                            <i class="fa-solid fa-wand-magic-sparkles text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-800">專業技能</h3>
                     </div>
-                    <div class="min-w-0">
-                        <p class="text-xs font-bold text-slate-500">發送電子郵件</p>
-                        <p class="text-sm font-black text-slate-900 truncate">bd1151007@venus.lit.edu.tw</p>
-                    </div>
-                </a>
+                    <ul class="space-y-4">
+                        <li class="group flex items-center bg-slate-50 p-4 rounded-2xl">
+                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-teal-500 shadow-sm mr-4 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-camera-retro"></i>
+                            </div>
+                            <span class="text-lg font-medium text-slate-700">拍照 (Photography)</span>
+                        </li>
+                        <li class="group flex items-center bg-slate-50 p-4 rounded-2xl">
+                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-teal-500 shadow-sm mr-4 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-film"></i>
+                            </div>
+                            <span class="text-lg font-medium text-slate-700">剪輯影片 (Video Editing)</span>
+                        </li>
+                    </ul>
+                </div>
 
-                <!-- Line -->
-                <button onclick="copyToClipboard('0625707284', 'Line ID')" class="bg-white p-4 rounded-2xl neo-btn flex items-center gap-3.5 hover:bg-emerald-50 text-left">
-                    <div class="w-11 h-11 rounded-xl bg-[#06C755] border-2 border-slate-900 flex items-center justify-center text-white flex-shrink-0">
-                        <i class="fa-brands fa-line text-2xl"></i>
+                <!-- Interests -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-50 flex items-center justify-center mr-4 text-indigo-500">
+                            <i class="fa-solid fa-heart text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-800">生活興趣</h3>
                     </div>
-                    <div class="min-w-0">
-                        <p class="text-xs font-bold text-slate-500">點擊複製 Line ID</p>
-                        <p class="text-sm font-black text-slate-900">0625707284</p>
-                    </div>
-                </button>
-
-                <!-- Instagram -->
-                <a href="https://instagram.com/_cholhp" target="_blank" class="bg-white p-4 rounded-2xl neo-btn flex items-center gap-3.5 hover:bg-pink-50">
-                    <div class="w-11 h-11 rounded-xl bg-pink-500 border-2 border-slate-900 flex items-center justify-center text-white flex-shrink-0">
-                        <i class="fa-brands fa-instagram text-2xl"></i>
-                    </div>
-                    <div class="min-w-0">
-                        <p class="text-xs font-bold text-slate-500">追蹤 Instagram</p>
-                        <p class="text-sm font-black text-slate-900">@_cholhp</p>
-                    </div>
-                </a>
-
-                <!-- TikTok -->
-                <a href="https://www.tiktok.com/@_cholhp" target="_blank" class="bg-white p-4 rounded-2xl neo-btn flex items-center gap-3.5 hover:bg-slate-100">
-                    <div class="w-11 h-11 rounded-xl bg-slate-900 border-2 border-slate-900 flex items-center justify-center text-white flex-shrink-0">
-                        <i class="fa-brands fa-tiktok text-xl"></i>
-                    </div>
-                    <div class="min-w-0">
-                        <p class="text-xs font-bold text-slate-500">追蹤 TikTok</p>
-                        <p class="text-sm font-black text-slate-900">@_cholhp</p>
-                    </div>
-                </a>
+                    <ul class="space-y-4">
+                        <li class="group flex items-center bg-slate-50 p-4 rounded-2xl">
+                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-indigo-400 shadow-sm mr-4 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+                            <span class="text-lg font-medium text-slate-700">讀書 (Reading)</span>
+                        </li>
+                        <li class="group flex items-center bg-slate-50 p-4 rounded-2xl">
+                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-indigo-400 shadow-sm mr-4 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-moon"></i>
+                            </div>
+                            <span class="text-lg font-medium text-slate-700">睡覺 (Sleeping)</span>
+                        </li>
+                        <li class="group flex items-center bg-slate-50 p-4 rounded-2xl">
+                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-indigo-400 shadow-sm mr-4 group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-volleyball"></i>
+                            </div>
+                            <span class="text-lg font-medium text-slate-700">打排球 (Volleyball)</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
-        </section>
 
-    </main>
+            <!-- ================= PORTFOLIO GALLERY (4 ITEMS) ================= -->
+            <div class="mb-16">
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <h2 class="text-sm font-bold tracking-widest text-slate-400 uppercase mb-1">Portfolio</h2>
+                        <h3 class="text-2xl font-bold text-slate-800">作品集</h3>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Work 1 -->
+                    <div class="group relative rounded-3xl overflow-hidden bg-white shadow-sm border border-slate-100 aspect-[3/4]">
+                        <img src="images/GEM_PHOTO_9166A854-0B48-470C-8FAB-C2270B25475F_L0_001_recent_photo_B13D4E80-444C-477D-B1D0-1FA0F0E5A193.jpg" alt="生活光影隨拍" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 img-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div>
+                                <p class="text-teal-300 text-xs font-semibold uppercase tracking-wider mb-1">Photography</p>
+                                <span class="text-white font-medium text-lg">生活光影隨拍</span>
+                            </div>
+                        </div>
+                    </div>
 
-    <!-- ================= IMAGE LIGHTBOX MODAL ================= -->
-    <div id="imageModal" onclick="closeModal()" class="fixed inset-0 bg-slate-900/80 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
-        <div onclick="event.stopPropagation()" class="bg-white rounded-3xl p-4 max-w-lg w-full neo-card relative">
-            <button onclick="closeModal()" class="absolute -top-4 -right-4 w-10 h-10 bg-amber-400 rounded-full neo-btn flex items-center justify-center font-black text-slate-900">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-            <div class="rounded-2xl overflow-hidden border-2 border-slate-900 bg-slate-100 max-h-[70vh] flex items-center justify-center">
-                <img id="modalImg" src="" alt="" class="w-full h-auto max-h-[70vh] object-contain">
+                    <!-- Work 2 -->
+                    <div class="group relative rounded-3xl overflow-hidden bg-white shadow-sm border border-slate-100 aspect-[3/4]">
+                        <img src="images/GEM_PHOTO_4FB9A467-D327-4DAF-8F62-6B8CECC62F8C_L0_001_recent_photo_211EF333-A70A-4ECB-90E7-CC3ADBFC04E5.jpg" alt="士林官邸花卉記錄" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 img-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div>
+                                <p class="text-teal-300 text-xs font-semibold uppercase tracking-wider mb-1">Photography</p>
+                                <span class="text-white font-medium text-lg">士林官邸花卉記錄</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Work 3 -->
+                    <div class="group relative rounded-3xl overflow-hidden bg-white shadow-sm border border-slate-100 aspect-[3/4]">
+                        <img src="images/GEM_PHOTO_27E964A6-87C5-4E67-B61D-7ED6D4B4EFF9_L0_001_recent_photo_6CEE28FC-C9B4-4048-88FD-0D591AD249C9.jpg" alt="海面波光" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 img-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div>
+                                <p class="text-teal-300 text-xs font-semibold uppercase tracking-wider mb-1">Photography</p>
+                                <span class="text-white font-medium text-lg">海面波光</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Work 4 -->
+                    <div class="group relative rounded-3xl overflow-hidden bg-white shadow-sm border border-slate-100 aspect-[3/4]">
+                        <img src="images/GEM_PHOTO_05C62E91-29B2-4422-9149-83EBE4875A3F_L0_001_recent_photo_2C3A0746-1F59-41D2-8A0C-400F0E2F12BA.jpg" alt="手繪人像創作" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 img-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div>
+                                <p class="text-teal-300 text-xs font-semibold uppercase tracking-wider mb-1">Art & Painting</p>
+                                <span class="text-white font-medium text-lg">手繪人像創作</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="mt-4 px-2">
-                <h3 id="modalTitle" class="text-xl font-black text-slate-900"></h3>
-                <p id="modalDesc" class="text-sm font-medium text-slate-600 mt-1"></p>
+
+            <!-- Contact Section -->
+            <div>
+                <h2 class="text-sm font-bold tracking-widest text-slate-400 uppercase mb-8">Get In Touch</h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Email Card -->
+                    <a href="mailto:bd1151007@venus.lit.edu.tw" class="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 flex items-center group hover:-translate-y-1 hover:shadow-md transition-all">
+                        <div class="w-14 h-14 rounded-full bg-blue-50 flex items-center justify-center text-blue-500 mr-4 flex-shrink-0 group-hover:bg-blue-500 group-hover:text-white transition-colors">
+                            <i class="fa-regular fa-envelope text-2xl"></i>
+                        </div>
+                        <div class="min-w-0">
+                            <p class="text-sm text-slate-400 mb-1">發送電子郵件</p>
+                            <p class="text-slate-700 font-medium break-all text-sm">bd1151007@venus.lit.edu.tw</p>
+                        </div>
+                    </a>
+
+                    <!-- Line Card -->
+                    <button onclick="copyToClipboard('0625707284', 'Line ID')" class="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 flex items-center group hover:-translate-y-1 hover:shadow-md transition-all text-left focus:outline-none">
+                        <div class="w-14 h-14 rounded-full bg-[#F2FBF5] flex items-center justify-center text-[#06C755] mr-4 flex-shrink-0 group-hover:bg-[#06C755] group-hover:text-white transition-colors">
+                            <i class="fa-brands fa-line text-3xl"></i>
+                        </div>
+                        <div class="min-w-0">
+                            <p class="text-sm text-slate-400 mb-1">點擊複製 Line ID</p>
+                            <p class="text-slate-700 font-medium">0625707284</p>
+                        </div>
+                    </button>
+
+                    <!-- Instagram Card -->
+                    <a href="https://instagram.com/_cholhp" target="_blank" class="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 flex items-center group hover:-translate-y-1 hover:shadow-md transition-all">
+                        <div class="w-14 h-14 rounded-full bg-[#FDF2F7] flex items-center justify-center text-[#E1306C] mr-4 flex-shrink-0 group-hover:bg-[#E1306C] group-hover:text-white transition-colors">
+                            <i class="fa-brands fa-instagram text-3xl"></i>
+                        </div>
+                        <div class="min-w-0">
+                            <p class="text-sm text-slate-400 mb-1">追蹤 Instagram</p>
+                            <p class="text-slate-700 font-medium truncate">@_cholhp</p>
+                        </div>
+                    </a>
+
+                    <!-- TikTok Card -->
+                    <a href="https://www.tiktok.com/@_cholhp" target="_blank" class="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 flex items-center group hover:-translate-y-1 hover:shadow-md transition-all">
+                        <div class="w-14 h-14 rounded-full bg-slate-100 flex items-center justify-center text-slate-800 mr-4 flex-shrink-0 group-hover:bg-slate-900 group-hover:text-white transition-colors">
+                            <i class="fa-brands fa-tiktok text-2xl"></i>
+                        </div>
+                        <div class="min-w-0">
+                            <p class="text-sm text-slate-400 mb-1">追蹤 TikTok</p>
+                            <p class="text-slate-700 font-medium truncate">@_cholhp</p>
+                        </div>
+                    </a>
+                </div>
             </div>
+
         </div>
     </div>
 
     <!-- Toast Notification -->
-    <div id="toast" class="fixed bottom-6 right-6 translate-y-[150%] opacity-0 bg-slate-900 text-white px-5 py-3.5 rounded-2xl border-2 border-amber-400 shadow-xl transition-all duration-300 z-50 flex items-center gap-2.5 font-bold text-sm pointer-events-none">
-        <i class="fa-solid fa-circle-check text-amber-400"></i>
-        <span id="toastMessage">已複製</span>
+    <div id="toast" class="fixed bottom-8 right-8 md:bottom-12 md:right-12 translate-y-[150%] opacity-0 bg-slate-800 text-white px-6 py-4 rounded-2xl shadow-2xl transition-all duration-500 z-50 flex items-center pointer-events-none">
+        <div class="w-8 h-8 rounded-full bg-emerald-500/20 flex items-center justify-center mr-3">
+            <i class="fa-solid fa-check text-emerald-400"></i>
+        </div>
+        <span id="toastMessage" class="font-medium">已複製</span>
     </div>
 
+    <!-- JavaScript for Interactions -->
     <script>
-        // เปิดดูรูปขยายใหญ่
-        function openModal(card) {
-            const img = card.querySelector('img');
-            const title = card.querySelector('h3').textContent;
-            const desc = card.querySelector('p').textContent;
-
-            document.getElementById('modalImg').src = img.src;
-            document.getElementById('modalTitle').textContent = title;
-            document.getElementById('modalDesc').textContent = desc;
-
-            const modal = document.getElementById('imageModal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
+        function handleImageUpload(event) {
+            const file = event.target.files[0];
+            if (file) {
+                if (!file.type.match('image.*')) {
+                    showToast('請上傳圖片檔案 (JPEG, PNG 等)');
+                    return;
+                }
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const previewElement = document.getElementById('profilePreview');
+                    previewElement.style.opacity = '0.5';
+                    setTimeout(() => {
+                        previewElement.src = e.target.result;
+                        previewElement.style.opacity = '1';
+                        showToast('個人照片已更新！');
+                    }, 200);
+                }
+                reader.readAsDataURL(file);
+            }
         }
 
-        // ปิดรูปขยาย
-        function closeModal() {
-            const modal = document.getElementById('imageModal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        // คัดลอก Line ID
         function copyToClipboard(text, label) {
             const el = document.createElement('textarea');
             el.value = text;
@@ -355,9 +312,10 @@
             el.setSelectionRange(0, 99999);
             try {
                 document.execCommand('copy');
-                showToast(`${label} (${text}) 已複製！`);
+                showToast(`✅ ${label} (${text}) 已複製！`);
             } catch (err) {
-                showToast('複製失敗，請手動複製');
+                console.error('複製失敗', err);
+                showToast('複製失敗，請手動選取複製。');
             }
             document.body.removeChild(el);
         }
@@ -365,14 +323,15 @@
         let toastTimeout;
         function showToast(message) {
             const toast = document.getElementById('toast');
-            document.getElementById('toastMessage').textContent = message;
+            const toastMessage = document.getElementById('toastMessage');
+            toastMessage.textContent = message;
             if (toastTimeout) clearTimeout(toastTimeout);
             toast.classList.remove('translate-y-[150%]', 'opacity-0');
             toast.classList.add('translate-y-0', 'opacity-100');
             toastTimeout = setTimeout(() => {
                 toast.classList.remove('translate-y-0', 'opacity-100');
                 toast.classList.add('translate-y-[150%]', 'opacity-0');
-            }, 2500);
+            }, 3000);
         }
     </script>
 </body>
