@@ -31,7 +31,6 @@
         }
     </script>
     <style>
-        /* Custom image hover effect */
         .img-overlay {
             background: linear-gradient(to top, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0) 100%);
         }
@@ -77,7 +76,6 @@
         </div>
 
         <!-- ================= RIGHT COLUMN: DETAILS ================= -->
-        <!-- Spacer for fixed left column on desktop -->
         <div class="hidden lg:block lg:w-2/5 xl:w-1/3 flex-shrink-0"></div>
 
         <div class="lg:w-3/5 xl:w-2/3 flex flex-col justify-center p-8 md:p-16 lg:p-24 xl:px-32 bg-[#F8FAFC]">
@@ -162,17 +160,42 @@
                 </div>
             </div>
 
+            <!-- ================= VIDEO PORTFOLIO ================= -->
+            <div class="mb-16">
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <h2 class="text-sm font-bold tracking-widest text-slate-400 uppercase mb-1">Video Editing</h2>
+                        <h3 class="text-2xl font-bold text-slate-800">影片剪輯作品</h3>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-100">
+                    <div class="rounded-2xl overflow-hidden bg-slate-900 aspect-video">
+                        <video controls playsinline class="w-full h-full object-contain">
+                            <source src="images/video1.mp4" type="video/mp4">
+                            您的瀏覽器不支援播放此影片。
+                        </video>
+                    </div>
+                    <div class="mt-4 flex items-center justify-between">
+                        <div>
+                            <p class="text-teal-600 text-xs font-semibold uppercase tracking-wider mb-1">Video Project</p>
+                            <h4 class="text-lg font-bold text-slate-800">生活剪輯記錄 (Vlog / Short Clip)</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- ================= PORTFOLIO GALLERY (4 ITEMS) ================= -->
             <div class="mb-16">
                 <div class="flex items-center justify-between mb-6">
                     <div>
                         <h2 class="text-sm font-bold tracking-widest text-slate-400 uppercase mb-1">Portfolio</h2>
-                        <h3 class="text-2xl font-bold text-slate-800">作品集</h3>
+                        <h3 class="text-2xl font-bold text-slate-800">攝影與繪畫作品集</h3>
                     </div>
                 </div>
                 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                    <!-- Work 1: Forest, Sunset & Park Collage -->
+                    <!-- Work 1 -->
                     <div class="group relative rounded-3xl overflow-hidden bg-white shadow-sm border border-slate-100 aspect-[3/4]">
                         <img src="images/GEM_PHOTO_9166A854-0B48-470C-8FAB-C2270B25475F_L0_001_recent_photo_B13D4E80-444C-477D-B1D0-1FA0F0E5A193.jpg" alt="生活光影隨拍" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <div class="absolute inset-0 img-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
@@ -183,7 +206,7 @@
                         </div>
                     </div>
 
-                    <!-- Work 2: Shilin Official Residence Flowers -->
+                    <!-- Work 2 -->
                     <div class="group relative rounded-3xl overflow-hidden bg-white shadow-sm border border-slate-100 aspect-[3/4]">
                         <img src="images/GEM_PHOTO_4FB9A467-D327-4DAF-8F62-6B8CECC62F8C_L0_001_recent_photo_211EF333-A70A-4ECB-90E7-CC3ADBFC04E5.jpg" alt="士林官邸花卉記錄" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <div class="absolute inset-0 img-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
@@ -194,7 +217,7 @@
                         </div>
                     </div>
 
-                    <!-- Work 3: Sea & Sunlight -->
+                    <!-- Work 3 -->
                     <div class="group relative rounded-3xl overflow-hidden bg-white shadow-sm border border-slate-100 aspect-[3/4]">
                         <img src="images/GEM_PHOTO_27E964A6-87C5-4E67-B61D-7ED6D4B4EFF9_L0_001_recent_photo_6CEE28FC-C9B4-4048-88FD-0D591AD249C9.jpg" alt="海面波光" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <div class="absolute inset-0 img-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
@@ -205,7 +228,7 @@
                         </div>
                     </div>
 
-                    <!-- Work 4: Painting -->
+                    <!-- Work 4 -->
                     <div class="group relative rounded-3xl overflow-hidden bg-white shadow-sm border border-slate-100 aspect-[3/4]">
                         <img src="images/GEM_PHOTO_05C62E91-29B2-4422-9149-83EBE4875A3F_L0_001_recent_photo_2C3A0746-1F59-41D2-8A0C-400F0E2F12BA.jpg" alt="手繪人像創作" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <div class="absolute inset-0 img-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
@@ -222,7 +245,7 @@
             <div>
                 <h2 class="text-sm font-bold tracking-widest text-slate-400 uppercase mb-8">Get In Touch</h2>
                 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     <!-- Email Card -->
                     <a href="mailto:bd1151007@venus.lit.edu.tw" class="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 flex items-center group hover:-translate-y-1 hover:shadow-md transition-all">
                         <div class="w-14 h-14 rounded-full bg-blue-50 flex items-center justify-center text-blue-500 mr-4 flex-shrink-0 group-hover:bg-blue-500 group-hover:text-white transition-colors">
@@ -234,7 +257,7 @@
                         </div>
                     </a>
 
-                    <!-- Line Card (Click to copy) -->
+                    <!-- Line Card -->
                     <button onclick="copyToClipboard('0625707284', 'Line ID')" class="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 flex items-center group hover:-translate-y-1 hover:shadow-md transition-all text-left focus:outline-none">
                         <div class="w-14 h-14 rounded-full bg-[#F2FBF5] flex items-center justify-center text-[#06C755] mr-4 flex-shrink-0 group-hover:bg-[#06C755] group-hover:text-white transition-colors">
                             <i class="fa-brands fa-line text-3xl"></i>
@@ -255,6 +278,17 @@
                             <p class="text-slate-700 font-medium truncate">@_cholhp</p>
                         </div>
                     </a>
+
+                    <!-- TikTok Card -->
+                    <a href="https://www.tiktok.com/@_cholhp" target="_blank" class="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 flex items-center group hover:-translate-y-1 hover:shadow-md transition-all">
+                        <div class="w-14 h-14 rounded-full bg-slate-100 flex items-center justify-center text-slate-800 mr-4 flex-shrink-0 group-hover:bg-slate-900 group-hover:text-white transition-colors">
+                            <i class="fa-brands fa-tiktok text-2xl"></i>
+                        </div>
+                        <div class="min-w-0">
+                            <p class="text-sm text-slate-400 mb-1">追蹤 TikTok</p>
+                            <p class="text-slate-700 font-medium truncate">@_cholhp</p>
+                        </div>
+                    </a>
                 </div>
             </div>
 
@@ -271,7 +305,6 @@
 
     <!-- JavaScript for Interactions -->
     <script>
-        // --- 1. 圖片上傳與預覽功能 ---
         function handleImageUpload(event) {
             const file = event.target.files[0];
             if (file) {
@@ -279,7 +312,6 @@
                     showToast('請上傳圖片檔案 (JPEG, PNG 等)');
                     return;
                 }
-
                 const reader = new FileReader();
                 reader.onload = function(e) {
                     const previewElement = document.getElementById('profilePreview');
@@ -294,7 +326,6 @@
             }
         }
 
-        // --- 2. 複製到剪貼簿功能 ---
         function copyToClipboard(text, label) {
             const el = document.createElement('textarea');
             el.value = text;
@@ -302,10 +333,8 @@
             el.style.position = 'absolute';
             el.style.left = '-9999px';
             document.body.appendChild(el);
-            
             el.select();
             el.setSelectionRange(0, 99999);
-            
             try {
                 document.execCommand('copy');
                 showToast(`✅ ${label} (${text}) 已複製！`);
@@ -313,23 +342,17 @@
                 console.error('複製失敗', err);
                 showToast('複製失敗，請手動選取複製。');
             }
-            
             document.body.removeChild(el);
         }
 
-        // --- 3. 提示框 (Toast Notification) 邏輯 ---
         let toastTimeout;
         function showToast(message) {
             const toast = document.getElementById('toast');
             const toastMessage = document.getElementById('toastMessage');
-            
             toastMessage.textContent = message;
-            
             if (toastTimeout) clearTimeout(toastTimeout);
-            
             toast.classList.remove('translate-y-[150%]', 'opacity-0');
             toast.classList.add('translate-y-0', 'opacity-100');
-            
             toastTimeout = setTimeout(() => {
                 toast.classList.remove('translate-y-0', 'opacity-100');
                 toast.classList.add('translate-y-[150%]', 'opacity-0');
